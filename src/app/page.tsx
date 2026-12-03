@@ -36,7 +36,7 @@ export default function Home() {
           lol max
         </Button>
         <Button
-          href="/portfolio"
+          href="#"
           variant="secondary"
           size="l"
           weight="strong"
@@ -45,7 +45,7 @@ export default function Home() {
         </Button>
         <Button
           href="#"
-          variant="/resume"
+          variant="#"
           size="l"
           weight="strong"
         >
