@@ -44,8 +44,8 @@ export default function Home() {
           DNR
         </Button>
         <Button
-          href="#"
-          variant="#"
+          href="/resume"
+          variant="secondary"
           size="l"
           weight="strong"
         >
