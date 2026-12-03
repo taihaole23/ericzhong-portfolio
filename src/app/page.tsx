@@ -33,10 +33,10 @@ export default function Home() {
           size="l"
           weight="strong"
         >
-          Holder 1
+          lol max
         </Button>
         <Button
-          href="#"
+          href="https://lol.ericzhong.ca"
           variant="secondary"
           size="l"
           weight="strong"
