@@ -28,7 +28,7 @@ export default function Home() {
           Font Maker
         </Button>
         <Button
-          href="#"
+          href="https://lol.ericzhong.ca"
           variant="secondary"
           size="l"
           weight="strong"
@@ -36,20 +36,20 @@ export default function Home() {
           lol max
         </Button>
         <Button
-          href="https://lol.ericzhong.ca"
+          href="/portfolio"
           variant="secondary"
           size="l"
           weight="strong"
         >
-          Holder 2
+          DNR
         </Button>
         <Button
           href="#"
-          variant="secondary"
+          variant="/resume"
           size="l"
           weight="strong"
         >
-          Holder 3
+          Resume
         </Button>
       </Flex>
     </Flex>
