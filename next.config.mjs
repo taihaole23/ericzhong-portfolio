@@ -22,6 +22,16 @@ const nextConfig = {
     compiler: "modern",
     silenceDeprecations: ["legacy-js-api"],
   },
+  async redirects() {
+    return [
+      {
+        source: "/resume",
+        destination: "/resume.webp",
+        permanent: false,
+      },
+    ];
+  },
+
 };
 
 export default withMDX(nextConfig);
